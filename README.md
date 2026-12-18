@@ -2,7 +2,7 @@
   <img src="Figures/blue_triangle_logo_hd.svg" alt="PrismQuant blue triangular logo" width="128" height="128">
 </p>
 
-<h1 align="center">[ICLR 27] PrismQuant</h1>
+<h1 align="center">[ICLR 2027] PrismQuant</h1>
 <p align="center"><b>Optimal Null-Space Rotations for Grouped Quantizers</b></p>
 
 <p align="center">
