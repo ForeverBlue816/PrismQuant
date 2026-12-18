@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://iclr.cc/Conferences/2027"><img alt="ICLR 2027 Accepted" src="https://img.shields.io/badge/ICLR_2027-Accepted-16834A?labelColor=253858"></a>
+  <a href="https://openreview.net/forum?id=VXb6iC5X71" title="View PrismQuant on OpenReview"><img alt="ICLR 2027 Accepted" src="https://img.shields.io/badge/ICLR_2027-Accepted-16834A?labelColor=253858"></a>
   <a href="https://arxiv.org/abs/2609.32429"><img alt="arXiv 2609.32429" src="https://img.shields.io/badge/arXiv-2609.32429-B31B1B?logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/ForeverBlue/PrismQuant-Qwen3-Base"><img alt="Hugging Face · Qwen3 Base" src="https://img.shields.io/badge/Models-Qwen3_Base-2F9BD6?logo=huggingface&logoColor=white"></a>
   <a href="https://paperswithcode.co/paper/2609.32429#results"><img alt="Papers with Code · Indexed results" src="https://img.shields.io/badge/Papers_with_Code-Results-16837A"></a>
@@ -19,6 +19,7 @@
 
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
+  <a href="docs/TUTORIAL.md">Tutorial</a> ·
   <a href="#released-models">Checkpoints</a> ·
   <a href="docs/models.md">Model guide</a> ·
   <a href="#method">Method</a> ·
@@ -29,7 +30,7 @@
 </p>
 
 <p align="center">
-  🎉 <b>News</b> (Dec 17, 2026) &nbsp;·&nbsp; PrismQuant has been accepted to <b>ICLR 2027</b>!
+  🎉 <b>News</b> (Dec 17, 2026) &nbsp;·&nbsp; PrismQuant has been accepted to <b><a href="https://openreview.net/forum?id=VXb6iC5X71">ICLR 2027</a></b>!
 </p>
 
 ![PrismQuant method overview](Figures/method.png)
@@ -42,7 +43,10 @@ and [paper figures](Figures/README.md).
 
 ## Quick start
 
-Use Python 3.10+ and a PyTorch installation appropriate for your CUDA version.
+For a CPU walkthrough with sample outputs, batch generation and offline loading,
+follow the [PrismQuant tutorial](docs/TUTORIAL.md).
+
+These quick-start examples use Python 3.10+ and a CUDA-enabled PyTorch build.
 
 ```bash
 git clone --depth 1 https://github.com/ForeverBlue816/PrismQuant.git
@@ -57,7 +61,10 @@ Start with the smallest released model:
 from prismquant import load_model
 
 model = load_model("qwen3_0.6b_base")
-print(model.generate("The key idea behind quantization is", max_new_tokens=64))
+try:
+    print(model.generate("The key idea behind quantization is", max_new_tokens=64))
+finally:
+    model.close()
 ```
 
 Or use the command line:
@@ -153,7 +160,7 @@ not be attributed to the floating-point reference loader above.
 prismquant/       Rotation, quantization, GPTQ, folding, loading and CUDA kernels
 examples/         Text completion and standalone rotation examples
 Figures/          Author-provided paper figures and shareable previews
-docs/             Model format, technical guide and reproduction pointers
+docs/             Tutorial, model format, technical guide and reproduction pointers
 tests/            Algebra, metadata, loading and generation checks
 ```
 
