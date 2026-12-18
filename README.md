@@ -2,7 +2,7 @@
   <img src="Figures/blue_triangle_logo_hd.svg" alt="PrismQuant blue triangular logo" width="128" height="128">
 </p>
 
-<h1 align="center">【ICLR 27】 PrismQuant</h1>
+<h1 align="center">[ICLR 27] PrismQuant</h1>
 <p align="center"><b>Optimal Null-Space Rotations for Grouped Quantizers</b></p>
 
 <p align="center">
@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://iclr.cc/Conferences/2027"><img alt="ICLR 2027 Accepted" src="https://img.shields.io/badge/ICLR_2027-Accepted-16834A?labelColor=253858"></a>
   <a href="https://arxiv.org/abs/2609.32429"><img alt="arXiv 2609.32429" src="https://img.shields.io/badge/arXiv-2609.32429-B31B1B?logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/ForeverBlue/PrismQuant-Qwen3-Base"><img alt="Hugging Face · Qwen3 Base" src="https://img.shields.io/badge/Models-Qwen3_Base-2F9BD6?logo=huggingface&logoColor=white"></a>
   <a href="https://paperswithcode.co/paper/2609.32429#results"><img alt="Papers with Code · Indexed results" src="https://img.shields.io/badge/Papers_with_Code-Results-16837A"></a>
