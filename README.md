@@ -1,28 +1,43 @@
-<div align="center">
+<p align="center">
+  <img src="Figures/blue_triangle_logo_hd.svg" alt="PrismQuant blue triangular logo" width="128" height="128">
+</p>
 
-<img src="Figures/blue_triangle_logo_hd.svg" alt="PrismQuant blue triangular logo" width="128" height="128">
+<h1 align="center">【ICLR 27】 PrismQuant</h1>
+<p align="center"><b>Optimal Null-Space Rotations for Grouped Quantizers</b></p>
 
-# PrismQuant
+<p align="center">
+  <a href="https://github.com/ForeverBlue816">Yanlong Chen</a> · Yining Chen · Song Zhang · Amirhossein Habibian · Yawei Li
+</p>
 
-**Optimal Null-Space Rotations for Grouped Quantizers**
+<p align="center">
+  <a href="https://arxiv.org/abs/2609.32429"><img alt="arXiv 2609.32429" src="https://img.shields.io/badge/arXiv-2609.32429-B31B1B?logo=arxiv&logoColor=white"></a>
+  <a href="https://huggingface.co/ForeverBlue/PrismQuant-Qwen3-Base"><img alt="Hugging Face · Qwen3 Base" src="https://img.shields.io/badge/Models-Qwen3_Base-2F9BD6?logo=huggingface&logoColor=white"></a>
+  <a href="https://paperswithcode.co/paper/2609.32429#results"><img alt="Papers with Code · Indexed results" src="https://img.shields.io/badge/Papers_with_Code-Results-16837A"></a>
+  <a href="LICENSE"><img alt="Apache 2.0 license" src="https://img.shields.io/badge/License-Apache_2.0-lightgrey"></a>
+</p>
 
-[Paper](https://arxiv.org/abs/2609.32429) · [Hugging Face](https://huggingface.co/ForeverBlue/PrismQuant-Qwen3-Base) · [Models](docs/models.md) · [Indexed results](https://paperswithcode.co/paper/2609.32429#results) · [Quick start](#quick-start) · [Method](#method) · [Figures](Figures/README.md) · [Reproduction](docs/reproduction.md)
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#released-models">Checkpoints</a> ·
+  <a href="docs/models.md">Model guide</a> ·
+  <a href="#method">Method</a> ·
+  <a href="#results-and-figures">Results</a> ·
+  <a href="Figures/README.md">Figures</a> ·
+  <a href="docs/reproduction.md">Reproduction</a> ·
+  <a href="#paper-and-citation">Citation</a>
+</p>
 
-[![arXiv](https://img.shields.io/badge/arXiv-2609.32429-b31b1b.svg)](https://arxiv.org/abs/2609.32429)
-
-</div>
-
-Official code and pretrained checkpoints for
-**[PrismQuant: Optimal Null-Space Rotations for Grouped Quantizers](https://arxiv.org/abs/2609.32429)**
-(arXiv:2609.32429), by Yanlong Chen, Yining Chen, Song Zhang, Amirhossein Habibian,
-and Yawei Li. See the [released models](#released-models) for all Hugging Face checkpoints.
+<p align="center">
+  🎉 <b>News</b> &nbsp;·&nbsp; PrismQuant has been accepted to <b>ICLR 2027</b>!
+</p>
 
 ![PrismQuant method overview](Figures/method.png)
 
 PrismQuant aligns high-energy activation directions with the constant directions
 of quantization groups. It combines calibrated orthogonal rotations, compact-WY
 representations and groupwise asymmetric INT4 quantization. This repository
-contains the core implementation, released model checkpoints and paper figures.
+contains the official implementation, [pretrained checkpoints](#released-models)
+and [paper figures](Figures/README.md).
 
 ## Quick start
 
