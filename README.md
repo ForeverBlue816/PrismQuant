@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  🎉 <b>News</b> &nbsp;·&nbsp; PrismQuant has been accepted to <b>ICLR 2027</b>!
+  🎉 <b>News</b> (Dec 17, 2026) &nbsp;·&nbsp; PrismQuant has been accepted to <b>ICLR 2027</b>!
 </p>
 
 ![PrismQuant method overview](Figures/method.png)
